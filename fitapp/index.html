@@ -10,14 +10,14 @@
       (function () {
         try {
           var c = localStorage.getItem('fitapp.theme');
-          var tones = { light: 'light', classic: 'light', glass: 'light', ocean: 'light', sunset: 'light', minimal: 'light', dark: 'dark', forest: 'dark', aurora: 'dark' };
+          var tones = { light: 'light', classic: 'light', glass: 'light', ocean: 'light', sunset: 'light', minimal: 'light', dark: 'dark', forest: 'dark', aurora: 'dark', premium: 'dark' };
           var id = tones[c] ? c : window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
           document.documentElement.dataset.theme = id;
           document.documentElement.dataset.tone = tones[id];
         } catch (e) {}
       })();
     </script>
-    <meta name="theme-color" content="#065F46" />
+    <meta name="theme-color" content="#090D10" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -25,8 +25,8 @@
     <link rel="icon" type="image/png" href="./icon-192.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <script type="module" crossorigin src="./assets/index-DNMeo-jx.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-PjQ9jmYV.css">
+    <script type="module" crossorigin src="./assets/index-BtRqkUi1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CjxdcZXF.css">
   </head>
   <body>
     <div id="root"></div>
