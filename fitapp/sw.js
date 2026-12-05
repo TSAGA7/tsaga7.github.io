@@ -1,5 +1,5 @@
-const CACHE = 'fitapp-mxaf1p1b';
-const FILES = ["./","apple-touch-icon.png","assets/brand-Bjis7KIV.js","assets/index-4oYbt_M2.js","assets/index-Cgn0_luu.js","assets/index-D3Mz4UNV.js","assets/index-b0hrHEYz.css","assets/pdf-BHjGzUp-.js","assets/pdfRender-BSW_eNcE.js","assets/xlsx-Dh_AbHMj.js","icon-192.png","icon-512.png","index.html","manifest.webmanifest","world/index.html"];
+const CACHE = 'fitapp-mxaff061';
+const FILES = ["./","apple-touch-icon.png","assets/brand-Bjis7KIV.js","assets/index-4oYbt_M2.js","assets/index-Cwid8H9f.js","assets/index-D3Mz4UNV.js","assets/index-DygXDGlJ.css","assets/pdf-S58eLcqI.js","assets/pdfRender-5JJWDeZX.js","assets/xlsx-iOS0SQv6.js","icon-192.png","icon-512.png","index.html","manifest.webmanifest","world/index.html"];
 self.addEventListener('install', (e) => {
   // Wait for «Обновить»: the open version keeps its cache until the user confirms.
   e.waitUntil(caches.open(CACHE).then((c) => Promise.all(FILES.map((f) => fetch(new Request(f, { cache: 'reload' })).then((r) => { if (!r.ok) throw new Error(f); return c.put(f, r); })))));
