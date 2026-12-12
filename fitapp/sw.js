@@ -1,5 +1,5 @@
-const CACHE = 'fitapp-mxksobys';
-const FILES = ["./","apple-touch-icon.png","assets/brand-Bjis7KIV.js","assets/index-4oYbt_M2.js","assets/index-BunPve8V.js","assets/index-D3Mz4UNV.js","assets/index-DJgeXM3b.css","assets/pdf-CNDJOq3A.js","assets/pdfRender-D1r-2RUO.js","assets/xlsx-a8CTVNMB.js","icon-192.png","icon-512.png","index.html","manifest.webmanifest","muscle-groups/back.png","muscle-groups/chest.png","world/index.html"];
+const CACHE = 'fitapp-mxksr80v';
+const FILES = ["./","apple-touch-icon.png","assets/brand-Bjis7KIV.js","assets/index-4oYbt_M2.js","assets/index-BPfpUdts.js","assets/index-Bn4pytM0.css","assets/index-D3Mz4UNV.js","assets/pdf-CO_WVdnk.js","assets/pdfRender-ckNfMVkk.js","assets/xlsx-B3VKJhwN.js","icon-192.png","icon-512.png","index.html","manifest.webmanifest","muscle-groups/all.png","muscle-groups/arms.png","muscle-groups/back.png","muscle-groups/chest.png","muscle-groups/core.png","muscle-groups/glutes.png","muscle-groups/legs.png","muscle-groups/shoulders.png","world/index.html"];
 self.addEventListener('install', (e) => {
   // Wait for «Обновить»: the open version keeps its cache until the user confirms.
   e.waitUntil(caches.open(CACHE).then((c) => Promise.all(FILES.map((f) => fetch(new Request(f, { cache: 'reload' })).then((r) => { if (!r.ok) throw new Error(f); return c.put(f, r); })))));
