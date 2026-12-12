@@ -1,4 +1,4 @@
-const CACHE = 'fitapp-mxksfs4k';
+const CACHE = 'fitapp-mxksg16a';
 const FILES = ["./","apple-touch-icon.png","assets/brand-Bjis7KIV.js","assets/index-4oYbt_M2.js","assets/index-BunPve8V.js","assets/index-D3Mz4UNV.js","assets/index-DJgeXM3b.css","assets/pdf-CNDJOq3A.js","assets/pdfRender-D1r-2RUO.js","assets/xlsx-a8CTVNMB.js","icon-192.png","icon-512.png","index.html","manifest.webmanifest","muscle-groups/back.png","muscle-groups/chest.png","world/index.html"];
 self.addEventListener('install', (e) => {
   // Wait for «Обновить»: the open version keeps its cache until the user confirms.
