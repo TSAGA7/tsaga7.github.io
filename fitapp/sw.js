@@ -1,5 +1,5 @@
-const CACHE = 'fitapp-mxksx1oq';
-const FILES = ["./","apple-touch-icon.png","assets/brand-Bjis7KIV.js","assets/index-4oYbt_M2.js","assets/index-D3Mz4UNV.js","assets/index-DpY_gZev.js","assets/index-_YTI7gSe.css","assets/pdf-Cn0TieeZ.js","assets/pdfRender-CR_YmjDI.js","assets/xlsx-CH25lIDt.js","icon-192.png","icon-512.png","index.html","manifest.webmanifest","muscle-groups/all.png","muscle-groups/arms.png","muscle-groups/back.png","muscle-groups/chest.png","muscle-groups/core.png","muscle-groups/glutes.png","muscle-groups/legs.png","muscle-groups/shoulders.png","world/index.html"];
+const CACHE = 'fitapp-mxktikw5';
+const FILES = ["./","apple-touch-icon.png","assets/brand-Bjis7KIV.js","assets/index-4oYbt_M2.js","assets/index-B-8dlmRv.js","assets/index-D3Mz4UNV.js","assets/index-_YTI7gSe.css","assets/pdf-BNVDz_Pb.js","assets/pdfRender-7ELIKBfw.js","assets/xlsx-CwJYDYb1.js","icon-192.png","icon-512.png","index.html","manifest.webmanifest","muscle-groups/all.png","muscle-groups/arms.png","muscle-groups/back.png","muscle-groups/chest.png","muscle-groups/core.png","muscle-groups/glutes.png","muscle-groups/legs.png","muscle-groups/shoulders.png","world/index.html"];
 self.addEventListener('install', (e) => {
   // Wait for «Обновить»: the open version keeps its cache until the user confirms.
   e.waitUntil(caches.open(CACHE).then((c) => Promise.all(FILES.map((f) => fetch(new Request(f, { cache: 'reload' })).then((r) => { if (!r.ok) throw new Error(f); return c.put(f, r); })))));
