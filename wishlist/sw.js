@@ -1,15 +1,30 @@
-const CACHE = "wishlist-f06af19dbd";
-const FILES = ["./","apple-touch-icon.png?h=f50e5cd214","assets/CosmicUniverse3D-DNzhiIUk.js?h=1ebfa42cd8","assets/guest-share-tqFMZC0H.js?h=9edd3e3a02","assets/index-BArWlLL-.css?h=18a6b55bf9","assets/index-VYVsWs6R.js?h=70d81f0fbe","assets/onest-cyrillic-wght-normal-DayYxulF.woff2?h=0b4bfaa142","assets/onest-latin-ext-wght-normal-QAhDxQuo.woff2?h=4d76dc3243","assets/onest-latin-wght-normal-Dun_Rd-l.woff2?h=44aca66be9","assets/share-api-BW_4GJGT.js?h=5bce28e4a3","assets/wishlist-app-D6vd-eRh.css?h=3cc4e3ea37","assets/wishlist-app-DTUbr4B-.js?h=6498f4f942","favicon.svg?h=2609fdea0d","icon-192.png?h=b2ed224c70","icon-512.png?h=b52025a1ad","icon-maskable-512.png?h=7066fe2142","index.html?h=10f95e059c","manifest.webmanifest?h=0a19a5c719","placeholder-event.svg?h=62e09f3df8","placeholder-place.svg?h=09ae45ba23","placeholder-purchase.svg?h=1788fbda0e","placeholder-trip.svg?h=442426229b","placeholder-venue.svg?h=3f4382155b"];
+const CACHE = "wishlist-188b258d7c";
+const INDEX_HTML = "<!doctype html>\n<html lang=\"ru\" class=\"dark\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\" />\n    <title>Wishlist</title>\n    <meta name=\"description\" content=\"Список желаний: покупки, поездки, накопления — всё на этом устройстве.\" />\n    <script>\n      (function () {\n        try {\n          var t = localStorage.getItem(\"wishlist-theme\");\n          var dark =\n            t === \"light\"\n              ? false\n              : t === \"dark\"\n                ? true\n                : window.matchMedia(\"(prefers-color-scheme: dark)\").matches;\n          var r = document.documentElement;\n          r.classList.toggle(\"light\", !dark);\n          r.classList.toggle(\"dark\", dark);\n          r.style.colorScheme = dark ? \"dark\" : \"light\";\n          var theme = document.querySelector('meta[name=\"theme-color\"]');\n          if (theme) theme.setAttribute(\"content\", dark ? \"#090b12\" : \"#e7eef8\");\n        } catch (e) {}\n      })();\n    </script>\n    <meta name=\"theme-color\" content=\"#090b12\" />\n    <meta name=\"apple-mobile-web-app-capable\" content=\"yes\" />\n    <meta name=\"mobile-web-app-capable\" content=\"yes\" />\n    <meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black-translucent\" />\n    <meta name=\"apple-mobile-web-app-title\" content=\"Wishlist\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"./favicon.svg\" />\n    <link rel=\"manifest\" href=\"./manifest.webmanifest\" />\n    <link rel=\"apple-touch-icon\" href=\"./apple-touch-icon.png\" />\n    <style>\n      /* Instant shell paint before JS — no white flash while IndexedDB opens. */\n      html,\n      body,\n      #root {\n        margin: 0;\n        height: 100%;\n        background: #090b12;\n        color: #f5f7fb;\n      }\n      body {\n        overflow: hidden;\n      }\n      .boot-shell {\n        position: fixed;\n        inset: 0;\n        min-height: 100lvh;\n        min-height: -webkit-fill-available;\n        display: flex;\n        flex-direction: column;\n        background:\n          radial-gradient(900px 520px at 12% -8%, rgba(255, 154, 112, 0.35), transparent 58%),\n          radial-gradient(760px 480px at 100% 0%, rgba(88, 118, 196, 0.32), transparent 52%),\n          linear-gradient(180deg, #24304a 0%, #121826 38%, #0b0e16 100%);\n      }\n      .boot-shell__bar {\n        height: 4.15rem;\n        margin: auto 0.5rem calc(10px + env(safe-area-inset-bottom, 0px));\n        border-radius: 1.4rem;\n        background: rgba(16, 18, 28, 0.55);\n        border: 1px solid rgba(255, 255, 255, 0.14);\n      }\n    </style>\n    <script type=\"module\" crossorigin src=\"./assets/index-COUviDDP.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"./assets/index-BIaEDhkQ.css\">\n  </head>\n  <body>\n    <div id=\"root\">\n      <div class=\"boot-shell\" aria-hidden=\"true\">\n        <div class=\"boot-shell__bar\"></div>\n      </div>\n    </div>\n  </body>\n</html>\n";
+const FILES = ["./","index.html","apple-touch-icon.png?h=f50e5cd214","assets/CosmicUniverse3D-BVzQOEX8.js?h=4e79c93996","assets/guest-share-Ct-WBy1l.js?h=e921955449","assets/index-BIaEDhkQ.css?h=3d24d255d2","assets/index-COUviDDP.js?h=600b738246","assets/onest-cyrillic-wght-normal-DayYxulF.woff2?h=0b4bfaa142","assets/onest-latin-ext-wght-normal-QAhDxQuo.woff2?h=4d76dc3243","assets/onest-latin-wght-normal-Dun_Rd-l.woff2?h=44aca66be9","assets/share-api-U-gHwCYt.js?h=d70e9a9a72","assets/wishlist-app-9EUgAkU7.css?h=c1333e04f0","assets/wishlist-app-D31JIFV8.js?h=328ca4cf6d","favicon.svg?h=2609fdea0d","icon-192.png?h=b2ed224c70","icon-512.png?h=b52025a1ad","icon-maskable-512.png?h=7066fe2142","manifest.webmanifest?h=0a19a5c719","placeholder-event.svg?h=62e09f3df8","placeholder-place.svg?h=09ae45ba23","placeholder-purchase.svg?h=1788fbda0e","placeholder-trip.svg?h=442426229b","placeholder-venue.svg?h=3f4382155b"];
+
+function shellResponse() {
+  return new Response(INDEX_HTML, { headers: { "Content-Type": "text/html; charset=utf-8" } });
+}
+
+async function fresh(response) {
+  if (!response.redirected && response.type !== "opaqueredirect") return response;
+  return new Response(await response.blob(), {
+    status: response.status,
+    statusText: response.statusText,
+    headers: response.headers,
+  });
+}
 
 async function fill(cache, file) {
+  if (file === "./" || file === "index.html") return cache.put(file, shellResponse());
   if (file.includes("?h=")) {
     const old = await caches.match(file);
     if (old) return cache.put(file, old);
   }
   const path = file.split("?")[0];
-  const response = await fetch(new Request(path, { cache: "reload" }));
+  const response = await fetch(path);
   if (!response.ok) throw new Error(path);
-  return cache.put(file, response);
+  return cache.put(file, await fresh(response));
 }
 
 self.addEventListener("install", (event) => {
